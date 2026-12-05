@@ -1,11 +1,11 @@
 # Date: 04-12-2026
 # Problem Number: 1859
 # Problem Title: Sorting the Sentence
-# LeetCode Link: https://leetcode.com/problems/slug/
+# LeetCode Link: https://leetcode.com/problems/sorting-the-sentence/
 # Difficulty: Easy
-# Topic: Array, String
-# Time Complexity: O(N)
-# Space Complexity: O(1)
+# Topic: String
+# Time Complexity: O(N * K)
+# Space Complexity: O(N * K)
 class Solution:
     def sortSentence(self, s: str) -> str:
         words = s.split()
