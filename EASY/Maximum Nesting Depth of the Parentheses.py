@@ -6,6 +6,7 @@
 # Topic: String
 # Time Complexity: O(N)
 # Space Complexity: O(1)
+
 class Solution:
     def maxDepth(self, s: str) -> int:
         count = 0
