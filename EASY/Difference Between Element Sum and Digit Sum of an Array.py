@@ -1,5 +1,5 @@
 # Date: 21-12-2026
-# Problem Number: 000
+# Problem Number: 2535
 # Problem Title: Difference Between Element Sum and Digit Sum of an Array
 # LeetCode Link: https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/description/
 # Difficulty: Easy
